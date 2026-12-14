@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ecsarmiento.nocapfacts",
+        "sha256_cert_fingerprints": ["0F:BD:8C:D9:CC:79:EC:83:B4:B0:13:D0:76:E7:EF:EA:F6:E6:1F:92:22:B5:BF:55:B5:C0:44:23:3E:77:DD:A2"]
+      }
+    }]
