@@ -1,50 +1,33 @@
 <!doctype html>
-
 <html lang="en"><head>
-
 <meta charset="utf-8">
-
 <meta name="viewport" content="width=device-width,initial-scale=1">
-
 <title>NO CAP FACTS</title>
-
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-
 <link rel="stylesheet" href="style.css">
-
-</head><body data-theme="neon">
-
+<link rel="manifest" href="manifest.json">
+</head>
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
+  <body data-theme="neon">
 <div class="bgfx"></div>
-
 <header class="top">
-
   <div class="logo">NO CAP<span>FACTS</span></div>
-
   <div class="chips">
-
     <div class="chip" title="Daily streak">🔥 <b id="hStreak">1</b></div>
-
     <div class="chip xp" title="XP">⚡ <b id="hXp">0</b> XP</div>
-
     <button class="chip snd" id="sndBtn" aria-label="Toggle sound"></button>
-
   </div>
-
 </header>
-
 <nav class="tabs" id="tabs"></nav>
-
 <main id="view"></main>
-
 <div id="modal" class="modal" hidden></div>
-
 <div id="toast" class="toast"></div>
-
 <script src="data.js"></script>
-
 <script src="app.js"></script>
-
 </body></html>
 
